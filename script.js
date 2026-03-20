@@ -1,6 +1,3 @@
-/**
- * script.js - Полная логика сайта radon-buzz.fit
- */
 
 document.addEventListener('DOMContentLoaded', () => {
     // 1. Инициализация иконок Lucide
